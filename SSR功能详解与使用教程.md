@@ -1,1 +1,1 @@
-https://github.com/nullhan/forum.wiki.git
+https://github.com/nullhan/forum/wiki/SSR%E5%8A%9F%E8%83%BD%E8%AF%A6%E8%A7%A3%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B
